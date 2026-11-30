@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
-import Image from "next/image";
+import { DKLogo, GajanandLogo } from "@/components/Logos";
 import toast, { Toaster } from "react-hot-toast";
 import { KeyRound, Lock } from "lucide-react";
 import { api, ApiError } from "@/components/daybook/api";
@@ -136,7 +136,10 @@ export default function PinGate() {
     <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-gray-900 p-4">
       <Toaster position="top-right" />
       <div className="w-full max-w-sm bg-white dark:bg-gray-800 rounded-2xl shadow-md border border-gray-200 dark:border-gray-700 p-6 space-y-5 text-center">
-        <Image src="/lightlogo.png" alt="logo" width={56} height={56} className="mx-auto" />
+        <div className="flex items-center justify-center gap-3">
+          <GajanandLogo size={56} />
+          <DKLogo size={56} />
+        </div>
         <div>
           <h1 className="text-2xl font-bold text-orange-500">Personal Day Book</h1>
           <p className="text-sm text-gray-500 mt-1">

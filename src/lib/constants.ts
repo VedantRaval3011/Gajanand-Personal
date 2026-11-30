@@ -37,5 +37,6 @@ export const PERSONAL_DAYBOOK_CATEGORIES = {
     'મેડિકલ ખર્ચ',
     'સામાજિક વ્યવહાર ખર્ચ',
     'SIP ખર્ચ',
+    'ઉધાર',
   ],
 } as const;

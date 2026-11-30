@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Image from "next/image";
+import { DKLogo, GajanandLogo } from "@/components/Logos";
 import { Ubuntu } from "next/font/google";
 import toast, { Toaster } from "react-hot-toast";
 import {
@@ -431,14 +431,13 @@ export default function PersonalBook({ onLock }: { onLock: () => void }) {
         <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-3 sm:p-4 space-y-3">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
             <div className="flex items-center gap-2">
-              <Image
-                src={isDarkMode ? "/GFLogo.png" : "/lightlogo.png"}
-                alt="logo"
-                height={50}
-                width={50}
+              <GajanandLogo
+                dark={isDarkMode}
+                size={50}
                 className="w-12 lg:w-14 cursor-pointer"
                 onClick={() => window.location.assign("/")}
               />
+              <DKLogo size={48} />
               <h1 className="text-2xl sm:text-3xl font-bold text-orange-500">Personal Day Book</h1>
             </div>
             <div className="flex items-center gap-2">
