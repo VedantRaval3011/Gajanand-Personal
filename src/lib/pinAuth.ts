@@ -12,7 +12,7 @@ export const LOCK_MS = 2 * 60 * 60 * 1000; // 2 hours
 const RESET_COOLDOWN_MS = 5 * 60 * 1000; // at most one "forgot PIN" mail per 5 minutes
 const SESSION_SECONDS = 12 * 60 * 60;
 const COOKIE = 'pdb_session';
-const COOKIE_PATH = '/personal-day-book';
+const COOKIE_PATH = '/personal';
 
 // Entries need a createdBy; this app has no user accounts, only the PIN.
 export const PERSONAL_USER: UserRef = { userId: 'personal', username: 'Personal' };

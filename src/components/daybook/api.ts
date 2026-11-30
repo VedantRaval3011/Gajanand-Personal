@@ -19,8 +19,8 @@ export class ApiError extends Error {
   }
 }
 
-// The app is served under /personal-day-book on the main domain (see next.config.ts basePath).
-export const BASE_PATH = "/personal-day-book";
+// The app is served under /personal on the main domain (see next.config.ts basePath).
+export const BASE_PATH = "/personal";
 
 export async function api<T>(url: string, init?: { method?: string; body?: unknown }): Promise<T> {
   let res: Response;
