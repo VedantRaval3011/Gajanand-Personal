@@ -19,7 +19,7 @@ export const DAYBOOK_CATEGORIES = {
 
 // Personal Day Book categories (Gujarati, as asked by the client).
 export const PERSONAL_DAYBOOK_CATEGORIES = {
-  income: ['ઓફિસ', 'ભાડુ', 'એક્સટ્રા'],
+  income: ['ઓફિસ', 'ભાડુ', 'એક્સટ્રા', 'ઉધાર પરત', 'R&R'],
   expense: [
     'ઘર ખર્ચ',
     'વીમા ખર્ચ',
@@ -38,5 +38,6 @@ export const PERSONAL_DAYBOOK_CATEGORIES = {
     'સામાજિક વ્યવહાર ખર્ચ',
     'SIP ખર્ચ',
     'ઉધાર',
+    'R&R',
   ],
 } as const;
